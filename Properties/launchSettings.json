@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SaLawsViewer": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "LAWS_AFRICA_TOKEN": "2d83456e37422e776222b15da4a95d5d4444ccaf"
+      }
+    }
+  }
+}
